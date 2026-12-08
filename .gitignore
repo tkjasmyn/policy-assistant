@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Conda
+.conda/
+
+# Model and data caches
+.cache/
+chroma/
+chromadb/
+models/
+*.db
+
+# Editor
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
