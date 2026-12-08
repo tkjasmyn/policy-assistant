@@ -25,3 +25,6 @@ models/
 # OS
 .DS_Store
 Thumbs.db
+
+
+chroma_db/
