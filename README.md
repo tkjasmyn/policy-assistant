@@ -76,6 +76,10 @@ To run the 15 test questions provided in the assessment and generate the `result
 
 This will make a `POST` request for each question and save the responses to `results.csv`.
 
+## Utilities
+
+- `check_db.py`: A utility script used during development to verify that the ChromaDB collection was successfully populated with document chunks and metadata. 
+
 ## Evaluation Summary
 
 Out of the 15 provided test questions, here are the final results:
