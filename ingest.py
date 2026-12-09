@@ -1,10 +1,14 @@
-import os
-import chromadb
+import os, chromadb, sys
 
 client = chromadb.PersistentClient(path='./chroma_db')
-collection = client.create_collection(name='company_policies')
+collection = client.get_or_create_collection(name='company_policies')
 
-filenames = os.listdir('policies')
+try:
+    filenames = os.listdir('policies')
+except FileNotFoundError:
+    print("Error: The 'policies' does not exist")
+    sys.exit(1)
+
 ids = []
 documents = []
 metadatas = []
